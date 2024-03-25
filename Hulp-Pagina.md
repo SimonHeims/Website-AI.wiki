@@ -8,7 +8,5 @@ https://code.visualstudio.com/docs/sourcecontrol/overview#:~:text=Once%20you%20a
 **Changing the Git user inside Visual Studio Code**: 
 https://stackoverflow.com/questions/42318673/changing-the-git-user-inside-visual-studio-code
 
-***
-
 ## Lukt het niet?
 Contacteer de Scrum Master via discord en vraag aan hem persoonlijk hulp.
