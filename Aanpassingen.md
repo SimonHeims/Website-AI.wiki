@@ -7,7 +7,7 @@ Homepage: Minder witruimte
 Homepage: Tekst Breeder
 
 Overal: Footers socials en mail
-## Inhoud (_Leo_)
+## Inhoud (_Leo_, _Simon_)
 Geschiedenis van AI toevoegen en geschiedenis van eigen bedrijf inkorten.
 
 Current page effect toevoegen op navbar.
