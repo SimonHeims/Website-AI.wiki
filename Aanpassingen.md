@@ -13,7 +13,7 @@ Geschiedenis van AI toevoegen en geschiedenis van eigen bedrijf inkorten.
 Current page effect toevoegen op navbar.
 
 Level 26 weg bij de About pagina
-Spelling --> Taalgebruik
+(Spelling --> Taalgebruik)
 ## Filter (_Driek_, _Simon_)
 
 Office filter uitbreiden
