@@ -14,7 +14,7 @@ Current page effect toevoegen op navbar.
 
 Level 26 weg bij de About pagina
 Spelling --> Taalgebruik
-## Filter (_Driek_)
+## Filter (_Driek_, _Simon_)
 
 Office filter uitbreiden
 * Word
