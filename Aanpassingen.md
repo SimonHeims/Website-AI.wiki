@@ -7,6 +7,8 @@ Homepage: Minder witruimte
 Homepage: Tekst Breeder
 
 Overal: Footers socials en mail
+
+Website responsief maken.
 ## Inhoud (_Leo_, _Simon_)
 Geschiedenis van AI toevoegen en geschiedenis van eigen bedrijf inkorten.
 
